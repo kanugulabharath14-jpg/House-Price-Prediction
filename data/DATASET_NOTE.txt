@@ -1,0 +1,1 @@
+housing_data.csv is synthetic demonstration data generated for offline execution. The script first attempts to use the public California Housing dataset. Do not describe fallback synthetic predictions as real-world market results.

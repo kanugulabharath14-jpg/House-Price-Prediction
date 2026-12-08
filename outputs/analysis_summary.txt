@@ -1,0 +1,13 @@
+HOUSE PRICE PREDICTION - ANALYSIS SUMMARY
+================================================
+Dataset source: California Housing (public)
+Records: 20640
+Features: 8
+Best model by test RMSE: Random Forest
+Best model MAE: 0.3276
+Best model RMSE: 0.5052
+Best model R2: 0.8052
+5-fold CV RMSE for Random Forest: 0.5104 +/- 0.0045
+
+Metrics are estimates on held-out data; performance depends on dataset quality.
+Synthetic fallback data is for demonstration only, not real market valuation.
